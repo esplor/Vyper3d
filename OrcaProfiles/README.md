@@ -50,11 +50,12 @@ Anycubic-profilen løftet dysa 30 mm rett opp fra siste vegg, og dro med seg en 
 Nå (som Curas Creality-profil):
 
 1. Varme og vifte av
-2. Retract 5 mm ekstra og løft 0,2 mm
+2. Retract 2 mm ekstra og løft 0,2 mm
 3. Flytt 5 mm sidelengs, så strengen ryker
 4. Løft til siste lag + 30 mm og vis frem printen
 
-Totalt 7 mm retract på slutten (2 mm wipe + 5 mm). De første ca. 7 mm av neste purge fyller dysa igjen.
+Det henger fortsatt ca. 10 mm "grisehale" på dysa etter printen. Det er PETG som renner mens dysa kjøles.
+5 mm ekstra retract ga samme hale, så 2 mm er beholdt. Purgen i startkoden skraper halen av.
 
 ## E-jerk og Linear Advance
 
