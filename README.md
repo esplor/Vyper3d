@@ -1,5 +1,10 @@
 # AnyCubic Vyper Samling
 
+| Mappe                         | Innhold                                              |
+|-------------------------------|------------------------------------------------------|
+| [CuraProfiles](CuraProfiles/) | Cura-profil, materiale og G-kode                     |
+| [OrcaProfiles](OrcaProfiles/) | OrcaSlicer-preset, start/slutt G-kode og kalibrering |
+
 ### Bytte dyse
 
 - Skru ut frontpanel, 4 skruer, øverst høyre er den korte skruen.
